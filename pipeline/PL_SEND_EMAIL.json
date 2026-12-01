@@ -78,7 +78,7 @@
 				"typeProperties": {
 					"variableName": "email_subject",
 					"value": {
-						"value": "@{pipeline().globalParameters.env} | @{if(greater(activity('Check Overall Failed Count').output.firstRow.count,0),'FAILED','SUCCESS')} | CARESYNC MASTER RUN",
+						"value": "@{pipeline().globalParameters.env} | @{if(greater(activity('Check Overall Failed Count').output.firstRow.count,0),'FAILED','SUCCESS')} | CARESYNC MASTER RUN\n\n\n",
 						"type": "Expression"
 					}
 				}
@@ -175,7 +175,7 @@
 				"typeProperties": {
 					"method": "POST",
 					"headers": {
-						"Content_Type": "application/json"
+						"Content-Type": "application/json"
 					},
 					"url": {
 						"value": "@pipeline().globalParameters.logic_apps_url",
