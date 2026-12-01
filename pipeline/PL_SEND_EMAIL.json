@@ -78,7 +78,7 @@
 				"typeProperties": {
 					"variableName": "email_subject",
 					"value": {
-						"value": "@{pipeline().globalParameters.env} | @{if(greater(activity('Check Overall Failed Count').output.firstRow.count,0),'FAILED','SUCCESS')} | CARESYNC MASTER RUN\n\n\n",
+						"value": "@trim(concat(\n    pipeline().globalParameters.env,\n    ' | ',\n    if(\n        greater(activity('Check Overall Failed Count').output.firstRow.count, 0),\n        'FAILED',\n        'SUCCESS'\n    ),\n    ' | CARESYNC MASTER RUN'\n))\n\n\n",
 						"type": "Expression"
 					}
 				}
