@@ -99,7 +99,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select count(*) as COUNT from ctrl.audit_log where adf_run_id='@{pipeline().parameters.adf_run_id}c'\nand STATUS != 'SUCCESS'",
+							"value": "select count(*) as COUNT from ctrl.audit_log where adf_run_id='@{pipeline().parameters.adf_run_id}'\nand STATUS != 'SUCCESS'",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
