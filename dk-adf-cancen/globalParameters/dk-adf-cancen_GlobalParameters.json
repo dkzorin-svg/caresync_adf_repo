@@ -1,1 +1,14 @@
-{}
+{
+	"email_recipient": {
+		"type": "string",
+		"value": "dhakumar82@gmail.com"
+	},
+	"env": {
+		"type": "string",
+		"value": "DEV"
+	},
+	"logic_apps_url": {
+		"type": "string",
+		"value": "https://prod-19.canadacentral.logic.azure.com:443/workflows/f98ea85daae446e4827b7330c707ef9b/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=fWNx-Wo7lE_iK0q5h2enJdW8p_T_1oX07yUd2D5pQp0"
+	}
+}
